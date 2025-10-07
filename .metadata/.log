@@ -57,7 +57,7 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64 E:\Nam4\VXL_VDK\STM32L
 
 !ENTRY org.eclipse.cdt.core 1 0 2025-09-15 09:36:35.948
 !MESSAGE Indexed 'lab2' (20 sources, 81 headers) in 5.74 sec: 4,883 declarations; 29,077 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0059%)
-!SESSION 2025-10-07 12:59:37.154 -----------------------------------------------
+!SESSION 2025-10-07 13:05:13.479 -----------------------------------------------
 eclipse.buildId=Version 1.19.0
 java.version=21.0.3
 java.vendor=Eclipse Adoptium
@@ -65,12 +65,12 @@ BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
 Framework arguments:  C:\stmlab2\lab2\.cproject
 Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\stmlab2\lab2\.cproject
 
-!ENTRY org.eclipse.core.resources 2 10035 2025-10-07 12:59:42.393
+!ENTRY org.eclipse.core.resources 2 10035 2025-10-07 13:05:19.948
 !MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
 
-!ENTRY org.eclipse.core.resources 4 567 2025-10-07 12:59:42.512
+!ENTRY org.eclipse.core.resources 4 567 2025-10-07 13:05:20.077
 !MESSAGE Workspace restored, but some problems occurred.
-!SUBENTRY 1 org.eclipse.core.resources 4 567 2025-10-07 12:59:42.512
+!SUBENTRY 1 org.eclipse.core.resources 4 567 2025-10-07 13:05:20.077
 !MESSAGE Could not read metadata for 'lab2'.
 !STACK 1
 org.eclipse.core.internal.resources.ResourceException(/lab2)[567]: java.lang.Exception: The project description file (.project) for 'lab2' is missing.  This file contains important information about the project.  The project will not function properly until this file is restored.
@@ -122,7 +122,7 @@ org.eclipse.core.internal.resources.ResourceException(/lab2)[567]: java.lang.Exc
 	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:668)
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
-!SUBENTRY 2 org.eclipse.core.resources 4 567 2025-10-07 12:59:42.522
+!SUBENTRY 2 org.eclipse.core.resources 4 567 2025-10-07 13:05:20.084
 !MESSAGE The project description file (.project) for 'lab2' is missing.  This file contains important information about the project.  The project will not function properly until this file is restored.
 !STACK 0
 java.lang.Exception: The project description file (.project) for 'lab2' is missing.  This file contains important information about the project.  The project will not function properly until this file is restored.
@@ -175,13 +175,13 @@ java.lang.Exception: The project description file (.project) for 'lab2' is missi
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-07 12:59:47.164
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-07 13:05:25.126
 !MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
 
-!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-07 12:59:47.166
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-07 13:05:25.129
 !MESSAGE Log4j2 initialized with config file C:\stmlab2\.metadata\.log4j2.xml
 
-!ENTRY com.st.stm32cube.ide.mcu.externaltools 4 0 2025-10-07 12:59:52.393
+!ENTRY com.st.stm32cube.ide.mcu.externaltools 4 0 2025-10-07 13:05:30.518
 !MESSAGE HRESULT: -2147024894
 !STACK 0
 com.sun.jna.platform.win32.Win32Exception: The system cannot find the file specified.
@@ -198,10 +198,10 @@ com.sun.jna.platform.win32.Win32Exception: The system cannot find the file speci
 	at com.st.stm32cube.ide.mcu.externaltools.ui.internal.startup.MCUExternalToolsStartup$1.run(MCUExternalToolsStartup.java:199)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
 
-!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-07 12:59:52.601
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-07 13:05:30.646
 !MESSAGE Started RMI Server, listening on port 41337
 
-!ENTRY org.eclipse.core.resources 4 368 2025-10-07 12:59:57.859
+!ENTRY org.eclipse.core.resources 4 368 2025-10-07 13:05:36.664
 !MESSAGE Resource '/lab2' does not exist.
 !STACK 0
 java.lang.Exception: Resource '/lab2' does not exist.
@@ -217,12 +217,12 @@ java.lang.Exception: Resource '/lab2' does not exist.
 	at org.eclipse.ui.actions.WorkspaceModifyOperation.run(WorkspaceModifyOperation.java:131)
 	at org.eclipse.jface.operation.ModalContext$ModalContextThread.run(ModalContext.java:124)
 
-!ENTRY org.eclipse.ui 4 4 2025-10-07 12:59:58.604
-!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@59362268, thread Worker-8: Executing the early startup extensions will interrupt UI thread.
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 12:59:58.604
-!MESSAGE Worker-8: Executing the early startup extensions thread is an instance of Worker or owns an ILock
+!ENTRY org.eclipse.ui 4 4 2025-10-07 13:05:37.675
+!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@513a8802, thread Worker-6: Executing the early startup extensions will interrupt UI thread.
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:05:37.675
+!MESSAGE Worker-6: Executing the early startup extensions thread is an instance of Worker or owns an ILock
 !STACK 0
-java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the early startup extensions
+java.lang.IllegalStateException: Call stack for thread Worker-6: Executing the early startup extensions
 	at java.management@21.0.3/sun.management.ThreadImpl.dumpThreads0(Native Method)
 	at java.management@21.0.3/sun.management.ThreadImpl.getThreadInfo(ThreadImpl.java:482)
 	at org.eclipse.ui.internal.UILockListener.reportInterruption(UILockListener.java:208)
@@ -238,7 +238,7 @@ java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the e
 	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
 	at org.eclipse.ui.internal.Workbench$39.run(Workbench.java:2733)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 12:59:58.604
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:05:37.675
 !MESSAGE UI thread waiting on a job or lock.
 !STACK 0
 java.lang.IllegalStateException: Call stack for thread main
@@ -270,7 +270,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1961)
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1947)
 	at org.eclipse.jface.viewers.StructuredViewer.lambda$2(StructuredViewer.java:1463)
-	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x00000001009c4000.run(Unknown Source)
+	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x000000010094e7d8.run(Unknown Source)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1392)
 	at org.eclipse.jface.viewers.TreeViewer.preservingSelection(TreeViewer.java:367)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1353)
@@ -278,7 +278,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.ColumnViewer.refresh(ColumnViewer.java:521)
 	at org.eclipse.jface.viewers.StructuredViewer.refresh(StructuredViewer.java:1417)
 	at org.eclipse.cdt.make.ui.MakeContentProvider.lambda$0(MakeContentProvider.java:242)
-	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100a83418.run(Unknown Source)
+	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100ac82d8.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -288,14 +288,14 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.dialogs.ProgressMonitorDialog.run(ProgressMonitorDialog.java:470)
 	at org.eclipse.ui.internal.progress.ProgressMonitorJobsDialog.run(ProgressMonitorJobsDialog.java:230)
 	at org.eclipse.ui.internal.progress.ProgressManager.lambda$26(ProgressManager.java:819)
-	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c15958.run(Unknown Source)
+	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c30a00.run(Unknown Source)
 	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:849)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:828)
 	at com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3.run(MCUProjectImporter.java:385)
 	at org.eclipse.ui.internal.PendingSyncExec.run(PendingSyncExec.java:68)
 	at org.eclipse.ui.internal.UILockListener.doPendingWork(UILockListener.java:166)
-	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100c14460.run(Unknown Source)
+	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100ab3a48.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -305,7 +305,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
 	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
 	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:639)
-	at org.eclipse.ui.internal.Workbench$$Lambda/0x0000000100262980.run(Unknown Source)
+	at org.eclipse.ui.internal.Workbench$$Lambda/0x000000010039c000.run(Unknown Source)
 	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
 	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:546)
 	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
@@ -325,12 +325,12 @@ java.lang.IllegalStateException: Call stack for thread main
 	at app//org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at app//org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.ui 4 4 2025-10-07 12:59:59.632
-!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@59362268, thread Worker-8: Executing the early startup extensions will interrupt UI thread.
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 12:59:59.632
-!MESSAGE Worker-8: Executing the early startup extensions thread is an instance of Worker or owns an ILock
+!ENTRY org.eclipse.ui 4 4 2025-10-07 13:05:38.703
+!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@513a8802, thread Worker-6: Executing the early startup extensions will interrupt UI thread.
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:05:38.703
+!MESSAGE Worker-6: Executing the early startup extensions thread is an instance of Worker or owns an ILock
 !STACK 0
-java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the early startup extensions
+java.lang.IllegalStateException: Call stack for thread Worker-6: Executing the early startup extensions
 	at java.management@21.0.3/sun.management.ThreadImpl.dumpThreads0(Native Method)
 	at java.management@21.0.3/sun.management.ThreadImpl.getThreadInfo(ThreadImpl.java:482)
 	at org.eclipse.ui.internal.UILockListener.reportInterruption(UILockListener.java:208)
@@ -346,7 +346,7 @@ java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the e
 	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
 	at org.eclipse.ui.internal.Workbench$39.run(Workbench.java:2733)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 12:59:59.632
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:05:38.703
 !MESSAGE UI thread waiting on a job or lock.
 !STACK 0
 java.lang.IllegalStateException: Call stack for thread main
@@ -378,7 +378,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1961)
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1947)
 	at org.eclipse.jface.viewers.StructuredViewer.lambda$2(StructuredViewer.java:1463)
-	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x00000001009c4000.run(Unknown Source)
+	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x000000010094e7d8.run(Unknown Source)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1392)
 	at org.eclipse.jface.viewers.TreeViewer.preservingSelection(TreeViewer.java:367)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1353)
@@ -386,7 +386,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.ColumnViewer.refresh(ColumnViewer.java:521)
 	at org.eclipse.jface.viewers.StructuredViewer.refresh(StructuredViewer.java:1417)
 	at org.eclipse.cdt.make.ui.MakeContentProvider.lambda$0(MakeContentProvider.java:242)
-	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100a83418.run(Unknown Source)
+	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100ac82d8.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -396,14 +396,14 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.dialogs.ProgressMonitorDialog.run(ProgressMonitorDialog.java:470)
 	at org.eclipse.ui.internal.progress.ProgressMonitorJobsDialog.run(ProgressMonitorJobsDialog.java:230)
 	at org.eclipse.ui.internal.progress.ProgressManager.lambda$26(ProgressManager.java:819)
-	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c15958.run(Unknown Source)
+	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c30a00.run(Unknown Source)
 	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:849)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:828)
 	at com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3.run(MCUProjectImporter.java:385)
 	at org.eclipse.ui.internal.PendingSyncExec.run(PendingSyncExec.java:68)
 	at org.eclipse.ui.internal.UILockListener.doPendingWork(UILockListener.java:166)
-	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100c14460.run(Unknown Source)
+	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100ab3a48.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -413,7 +413,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
 	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
 	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:639)
-	at org.eclipse.ui.internal.Workbench$$Lambda/0x0000000100262980.run(Unknown Source)
+	at org.eclipse.ui.internal.Workbench$$Lambda/0x000000010039c000.run(Unknown Source)
 	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
 	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:546)
 	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
@@ -433,10 +433,10 @@ java.lang.IllegalStateException: Call stack for thread main
 	at app//org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at app//org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.cdt.core 1 0 2025-10-07 13:00:04.167
-!MESSAGE Indexed 'lab2' (20 sources, 108 headers) in 3.91 sec: 8,709 declarations; 44,621 references; 2 unresolved inclusions; 36 syntax errors; 188 unresolved names (0.35%)
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-07 13:05:42.960
+!MESSAGE Indexed 'lab2' (20 sources, 108 headers) in 4.02 sec: 8,714 declarations; 44,747 references; 2 unresolved inclusions; 36 syntax errors; 188 unresolved names (0.35%)
 
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:00:40.255
+!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:07:06.746
 !MESSAGE Error
 !STACK 1
 org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
@@ -475,7 +475,7 @@ Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.me
 	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
 	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
 	... 28 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:00:40.256
+!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:07:06.748
 !MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
 !STACK 0
 java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
@@ -510,7 +510,7 @@ java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plu
 	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
 
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:00:40.262
+!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:07:06.753
 !MESSAGE Error
 !STACK 1
 org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
@@ -551,7 +551,7 @@ Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.me
 	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
 	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
 	... 30 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:00:40.262
+!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:07:06.754
 !MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
 !STACK 0
 java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
@@ -571,310 +571,6 @@ java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plu
 	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
 	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
 	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:533)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:02:11.356
-!MESSAGE Error
-!STACK 1
-org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-	at org.eclipse.core.internal.filesystem.Policy.error(Policy.java:32)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.checkTargetIsNotWritable(LocalFile.java:121)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:389)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getOutputStream(BuildConsolePartitioner.java:495)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getOutputStream(MultiBuildConsoleAdapter.java:100)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getOutputStream(CBuildConsole.java:66)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.prepareStreams(BuildRunnerHelper.java:147)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:129)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	... 28 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:02:11.356
-!MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-!STACK 0
-java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getOutputStream(BuildConsolePartitioner.java:495)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getOutputStream(MultiBuildConsoleAdapter.java:100)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getOutputStream(CBuildConsole.java:66)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.prepareStreams(BuildRunnerHelper.java:147)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:129)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:02:11.358
-!MESSAGE Error
-!STACK 1
-org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-	at org.eclipse.core.internal.filesystem.Policy.error(Policy.java:32)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.checkTargetIsNotWritable(LocalFile.java:121)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:389)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getInfoStream(BuildConsolePartitioner.java:500)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getInfoStream(MultiBuildConsoleAdapter.java:106)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getInfoStream(CBuildConsole.java:72)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:454)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:434)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:416)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:135)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	... 30 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:02:11.359
-!MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-!STACK 0
-java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getInfoStream(BuildConsolePartitioner.java:500)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getInfoStream(MultiBuildConsoleAdapter.java:106)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getInfoStream(CBuildConsole.java:72)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:454)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:434)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:416)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:135)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:03:21.217
-!MESSAGE Error
-!STACK 1
-org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-	at org.eclipse.core.internal.filesystem.Policy.error(Policy.java:32)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.checkTargetIsNotWritable(LocalFile.java:121)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:389)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getOutputStream(BuildConsolePartitioner.java:495)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getOutputStream(MultiBuildConsoleAdapter.java:100)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getOutputStream(CBuildConsole.java:66)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.prepareStreams(BuildRunnerHelper.java:147)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:129)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	... 28 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:03:21.217
-!MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-!STACK 0
-java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getOutputStream(BuildConsolePartitioner.java:495)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getOutputStream(MultiBuildConsoleAdapter.java:100)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getOutputStream(CBuildConsole.java:66)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.prepareStreams(BuildRunnerHelper.java:147)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:129)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:03:21.222
-!MESSAGE Error
-!STACK 1
-org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-	at org.eclipse.core.internal.filesystem.Policy.error(Policy.java:32)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.checkTargetIsNotWritable(LocalFile.java:121)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:389)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getInfoStream(BuildConsolePartitioner.java:500)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getInfoStream(MultiBuildConsoleAdapter.java:106)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getInfoStream(CBuildConsole.java:72)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:454)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:434)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:416)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:135)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
-	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:296)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:352)
-	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:441)
-	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
-	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:444)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:555)
-	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:503)
-	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:585)
-	at org.eclipse.core.internal.resources.Workspace.buildInternal(Workspace.java:595)
-	at org.eclipse.core.internal.resources.Workspace.build(Workspace.java:491)
-	at org.eclipse.ui.actions.BuildAction$1.runInWorkspace(BuildAction.java:288)
-	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
-	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	... 30 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:03:21.223
-!MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
-!STACK 0
-java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
-	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
-	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.logOpen(BuildConsolePartitioner.java:195)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.setStreamOpened(BuildConsolePartitioner.java:141)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildOutputStream.<init>(BuildOutputStream.java:41)
-	at org.eclipse.cdt.internal.ui.buildconsole.BuildConsolePartitioner.getInfoStream(BuildConsolePartitioner.java:500)
-	at org.eclipse.cdt.internal.ui.buildconsole.MultiBuildConsoleAdapter.getInfoStream(MultiBuildConsoleAdapter.java:106)
-	at org.eclipse.cdt.internal.ui.buildconsole.CBuildConsole.getInfoStream(CBuildConsole.java:72)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:454)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:434)
-	at org.eclipse.cdt.internal.core.BuildRunnerHelper.greeting(BuildRunnerHelper.java:416)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeExternalBuild(ExternalBuildRunner.java:135)
-	at org.eclipse.cdt.managedbuilder.core.ExternalBuildRunner.invokeBuild(ExternalBuildRunner.java:73)
-	at com.st.stm32cube.ide.mcu.toolchain.armnone.setup.BuildRunner.invokeBuild(BuildRunner.java:81)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:783)
-	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:530)
 	at org.eclipse.cdt.managedbuilder.internal.core.CommonBuilder.build(CommonBuilder.java:471)
 	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1077)
 	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
