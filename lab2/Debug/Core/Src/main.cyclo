@@ -1,9 +1,10 @@
 ../Core/Src/main.c:59:6:clear7SEG	1
 ../Core/Src/main.c:69:6:display7SEG	11
 ../Core/Src/main.c:170:6:update7SEG	5
-../Core/Src/main.c:219:5:main	2
-../Core/Src/main.c:274:6:SystemClock_Config	3
-../Core/Src/main.c:311:13:MX_TIM2_Init	4
-../Core/Src/main.c:356:13:MX_GPIO_Init	1
-../Core/Src/main.c:401:6:HAL_TIM_PeriodElapsedCallback	7
-../Core/Src/main.c:421:6:Error_Handler	1
+../Core/Src/main.c:214:6:updateClockBuffer	1
+../Core/Src/main.c:226:5:main	5
+../Core/Src/main.c:297:6:SystemClock_Config	3
+../Core/Src/main.c:334:13:MX_TIM2_Init	4
+../Core/Src/main.c:379:13:MX_GPIO_Init	1
+../Core/Src/main.c:424:6:HAL_TIM_PeriodElapsedCallback	7
+../Core/Src/main.c:444:6:Error_Handler	1

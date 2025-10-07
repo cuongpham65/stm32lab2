@@ -57,7 +57,7 @@ Command-line arguments:  -os win32 -ws win32 -arch x86_64 E:\Nam4\VXL_VDK\STM32L
 
 !ENTRY org.eclipse.cdt.core 1 0 2025-09-15 09:36:35.948
 !MESSAGE Indexed 'lab2' (20 sources, 81 headers) in 5.74 sec: 4,883 declarations; 29,077 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0059%)
-!SESSION 2025-10-07 13:09:01.382 -----------------------------------------------
+!SESSION 2025-10-07 13:12:18.183 -----------------------------------------------
 eclipse.buildId=Version 1.19.0
 java.version=21.0.3
 java.vendor=Eclipse Adoptium
@@ -65,12 +65,12 @@ BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
 Framework arguments:  C:\stmlab2\lab2\.cproject
 Command-line arguments:  -os win32 -ws win32 -arch x86_64 C:\stmlab2\lab2\.cproject
 
-!ENTRY org.eclipse.core.resources 2 10035 2025-10-07 13:09:05.755
+!ENTRY org.eclipse.core.resources 2 10035 2025-10-07 13:12:22.576
 !MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
 
-!ENTRY org.eclipse.core.resources 4 567 2025-10-07 13:09:05.883
+!ENTRY org.eclipse.core.resources 4 567 2025-10-07 13:12:22.699
 !MESSAGE Workspace restored, but some problems occurred.
-!SUBENTRY 1 org.eclipse.core.resources 4 567 2025-10-07 13:09:05.883
+!SUBENTRY 1 org.eclipse.core.resources 4 567 2025-10-07 13:12:22.699
 !MESSAGE Could not read metadata for 'lab2'.
 !STACK 1
 org.eclipse.core.internal.resources.ResourceException(/lab2)[567]: java.lang.Exception: The project description file (.project) for 'lab2' is missing.  This file contains important information about the project.  The project will not function properly until this file is restored.
@@ -122,7 +122,7 @@ org.eclipse.core.internal.resources.ResourceException(/lab2)[567]: java.lang.Exc
 	at org.eclipse.equinox.launcher.Main.invokeFramework(Main.java:668)
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
-!SUBENTRY 2 org.eclipse.core.resources 4 567 2025-10-07 13:09:05.890
+!SUBENTRY 2 org.eclipse.core.resources 4 567 2025-10-07 13:12:22.704
 !MESSAGE The project description file (.project) for 'lab2' is missing.  This file contains important information about the project.  The project will not function properly until this file is restored.
 !STACK 0
 java.lang.Exception: The project description file (.project) for 'lab2' is missing.  This file contains important information about the project.  The project will not function properly until this file is restored.
@@ -175,13 +175,13 @@ java.lang.Exception: The project description file (.project) for 'lab2' is missi
 	at org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-07 13:09:10.318
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2025-10-07 13:12:27.739
 !MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
 
-!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-07 13:09:10.320
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2025-10-07 13:12:27.740
 !MESSAGE Log4j2 initialized with config file C:\stmlab2\.metadata\.log4j2.xml
 
-!ENTRY com.st.stm32cube.ide.mcu.externaltools 4 0 2025-10-07 13:09:15.286
+!ENTRY com.st.stm32cube.ide.mcu.externaltools 4 0 2025-10-07 13:12:33.924
 !MESSAGE HRESULT: -2147024894
 !STACK 0
 com.sun.jna.platform.win32.Win32Exception: The system cannot find the file specified.
@@ -198,10 +198,10 @@ com.sun.jna.platform.win32.Win32Exception: The system cannot find the file speci
 	at com.st.stm32cube.ide.mcu.externaltools.ui.internal.startup.MCUExternalToolsStartup$1.run(MCUExternalToolsStartup.java:199)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
 
-!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-07 13:09:15.374
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2025-10-07 13:12:34.670
 !MESSAGE Started RMI Server, listening on port 41337
 
-!ENTRY org.eclipse.core.resources 4 368 2025-10-07 13:09:21.758
+!ENTRY org.eclipse.core.resources 4 368 2025-10-07 13:12:40.325
 !MESSAGE Resource '/lab2' does not exist.
 !STACK 0
 java.lang.Exception: Resource '/lab2' does not exist.
@@ -217,12 +217,12 @@ java.lang.Exception: Resource '/lab2' does not exist.
 	at org.eclipse.ui.actions.WorkspaceModifyOperation.run(WorkspaceModifyOperation.java:131)
 	at org.eclipse.jface.operation.ModalContext$ModalContextThread.run(ModalContext.java:124)
 
-!ENTRY org.eclipse.ui 4 4 2025-10-07 13:09:22.454
-!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@5c1e1d64, thread Worker-8: Executing the early startup extensions will interrupt UI thread.
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:09:22.454
-!MESSAGE Worker-8: Executing the early startup extensions thread is an instance of Worker or owns an ILock
+!ENTRY org.eclipse.ui 4 4 2025-10-07 13:12:41.163
+!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@26ec61d8, thread Worker-3: Executing the early startup extensions will interrupt UI thread.
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:12:41.163
+!MESSAGE Worker-3: Executing the early startup extensions thread is an instance of Worker or owns an ILock
 !STACK 0
-java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the early startup extensions
+java.lang.IllegalStateException: Call stack for thread Worker-3: Executing the early startup extensions
 	at java.management@21.0.3/sun.management.ThreadImpl.dumpThreads0(Native Method)
 	at java.management@21.0.3/sun.management.ThreadImpl.getThreadInfo(ThreadImpl.java:482)
 	at org.eclipse.ui.internal.UILockListener.reportInterruption(UILockListener.java:208)
@@ -238,7 +238,7 @@ java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the e
 	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
 	at org.eclipse.ui.internal.Workbench$39.run(Workbench.java:2733)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:09:22.454
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:12:41.163
 !MESSAGE UI thread waiting on a job or lock.
 !STACK 0
 java.lang.IllegalStateException: Call stack for thread main
@@ -270,7 +270,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1961)
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1947)
 	at org.eclipse.jface.viewers.StructuredViewer.lambda$2(StructuredViewer.java:1463)
-	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x0000000100938db0.run(Unknown Source)
+	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x000000010095c9c8.run(Unknown Source)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1392)
 	at org.eclipse.jface.viewers.TreeViewer.preservingSelection(TreeViewer.java:367)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1353)
@@ -278,7 +278,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.ColumnViewer.refresh(ColumnViewer.java:521)
 	at org.eclipse.jface.viewers.StructuredViewer.refresh(StructuredViewer.java:1417)
 	at org.eclipse.cdt.make.ui.MakeContentProvider.lambda$0(MakeContentProvider.java:242)
-	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100a5fb78.run(Unknown Source)
+	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100b002d8.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -288,14 +288,14 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.dialogs.ProgressMonitorDialog.run(ProgressMonitorDialog.java:470)
 	at org.eclipse.ui.internal.progress.ProgressMonitorJobsDialog.run(ProgressMonitorJobsDialog.java:230)
 	at org.eclipse.ui.internal.progress.ProgressManager.lambda$26(ProgressManager.java:819)
-	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c0f800.run(Unknown Source)
+	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c596b0.run(Unknown Source)
 	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:849)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:828)
 	at com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3.run(MCUProjectImporter.java:385)
 	at org.eclipse.ui.internal.PendingSyncExec.run(PendingSyncExec.java:68)
 	at org.eclipse.ui.internal.UILockListener.doPendingWork(UILockListener.java:166)
-	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100c0efc0.run(Unknown Source)
+	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100ab6d18.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -305,7 +305,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
 	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
 	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:639)
-	at org.eclipse.ui.internal.Workbench$$Lambda/0x00000001002630e0.run(Unknown Source)
+	at org.eclipse.ui.internal.Workbench$$Lambda/0x0000000100267c50.run(Unknown Source)
 	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
 	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:546)
 	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
@@ -325,12 +325,12 @@ java.lang.IllegalStateException: Call stack for thread main
 	at app//org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at app//org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.ui 4 4 2025-10-07 13:09:23.480
-!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@5c1e1d64, thread Worker-8: Executing the early startup extensions will interrupt UI thread.
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:09:23.481
-!MESSAGE Worker-8: Executing the early startup extensions thread is an instance of Worker or owns an ILock
+!ENTRY org.eclipse.ui 4 4 2025-10-07 13:12:42.190
+!MESSAGE To avoid deadlock while executing Display.syncExec() with argument: com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3@26ec61d8, thread Worker-3: Executing the early startup extensions will interrupt UI thread.
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:12:42.190
+!MESSAGE Worker-3: Executing the early startup extensions thread is an instance of Worker or owns an ILock
 !STACK 0
-java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the early startup extensions
+java.lang.IllegalStateException: Call stack for thread Worker-3: Executing the early startup extensions
 	at java.management@21.0.3/sun.management.ThreadImpl.dumpThreads0(Native Method)
 	at java.management@21.0.3/sun.management.ThreadImpl.getThreadInfo(ThreadImpl.java:482)
 	at org.eclipse.ui.internal.UILockListener.reportInterruption(UILockListener.java:208)
@@ -346,7 +346,7 @@ java.lang.IllegalStateException: Call stack for thread Worker-8: Executing the e
 	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
 	at org.eclipse.ui.internal.Workbench$39.run(Workbench.java:2733)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
-!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:09:23.481
+!SUBENTRY 1 org.eclipse.ui 4 4 2025-10-07 13:12:42.190
 !MESSAGE UI thread waiting on a job or lock.
 !STACK 0
 java.lang.IllegalStateException: Call stack for thread main
@@ -378,7 +378,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1961)
 	at org.eclipse.jface.viewers.AbstractTreeViewer.internalRefresh(AbstractTreeViewer.java:1947)
 	at org.eclipse.jface.viewers.StructuredViewer.lambda$2(StructuredViewer.java:1463)
-	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x0000000100938db0.run(Unknown Source)
+	at org.eclipse.jface.viewers.StructuredViewer$$Lambda/0x000000010095c9c8.run(Unknown Source)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1392)
 	at org.eclipse.jface.viewers.TreeViewer.preservingSelection(TreeViewer.java:367)
 	at org.eclipse.jface.viewers.StructuredViewer.preservingSelection(StructuredViewer.java:1353)
@@ -386,7 +386,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.viewers.ColumnViewer.refresh(ColumnViewer.java:521)
 	at org.eclipse.jface.viewers.StructuredViewer.refresh(StructuredViewer.java:1417)
 	at org.eclipse.cdt.make.ui.MakeContentProvider.lambda$0(MakeContentProvider.java:242)
-	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100a5fb78.run(Unknown Source)
+	at org.eclipse.cdt.make.ui.MakeContentProvider$$Lambda/0x0000000100b002d8.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -396,14 +396,14 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.jface.dialogs.ProgressMonitorDialog.run(ProgressMonitorDialog.java:470)
 	at org.eclipse.ui.internal.progress.ProgressMonitorJobsDialog.run(ProgressMonitorJobsDialog.java:230)
 	at org.eclipse.ui.internal.progress.ProgressManager.lambda$26(ProgressManager.java:819)
-	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c0f800.run(Unknown Source)
+	at org.eclipse.ui.internal.progress.ProgressManager$$Lambda/0x0000000100c596b0.run(Unknown Source)
 	at org.eclipse.swt.custom.BusyIndicator.showWhile(BusyIndicator.java:67)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:849)
 	at org.eclipse.ui.internal.progress.ProgressManager.busyCursorWhile(ProgressManager.java:828)
 	at com.st.stm32cube.ide.mcu.ide.ui.project.internal.MCUProjectImporter$3.run(MCUProjectImporter.java:385)
 	at org.eclipse.ui.internal.PendingSyncExec.run(PendingSyncExec.java:68)
 	at org.eclipse.ui.internal.UILockListener.doPendingWork(UILockListener.java:166)
-	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100c0efc0.run(Unknown Source)
+	at org.eclipse.ui.internal.UISynchronizer$$Lambda/0x0000000100ab6d18.run(Unknown Source)
 	at org.eclipse.swt.widgets.RunnableLock.run(RunnableLock.java:40)
 	at org.eclipse.swt.widgets.Synchronizer.runAsyncMessages(Synchronizer.java:132)
 	at org.eclipse.swt.widgets.Display.runAsyncMessages(Display.java:4099)
@@ -413,7 +413,7 @@ java.lang.IllegalStateException: Call stack for thread main
 	at org.eclipse.e4.ui.internal.workbench.swt.PartRenderingEngine.run(PartRenderingEngine.java:1042)
 	at org.eclipse.e4.ui.internal.workbench.E4Workbench.createAndRunUI(E4Workbench.java:153)
 	at org.eclipse.ui.internal.Workbench.lambda$3(Workbench.java:639)
-	at org.eclipse.ui.internal.Workbench$$Lambda/0x00000001002630e0.run(Unknown Source)
+	at org.eclipse.ui.internal.Workbench$$Lambda/0x0000000100267c50.run(Unknown Source)
 	at org.eclipse.core.databinding.observable.Realm.runWithDefault(Realm.java:339)
 	at org.eclipse.ui.internal.Workbench.createAndRunWorkbench(Workbench.java:546)
 	at org.eclipse.ui.PlatformUI.createAndRunWorkbench(PlatformUI.java:173)
@@ -433,10 +433,10 @@ java.lang.IllegalStateException: Call stack for thread main
 	at app//org.eclipse.equinox.launcher.Main.basicRun(Main.java:605)
 	at app//org.eclipse.equinox.launcher.Main.run(Main.java:1481)
 
-!ENTRY org.eclipse.cdt.core 1 0 2025-10-07 13:09:27.967
-!MESSAGE Indexed 'lab2' (20 sources, 108 headers) in 3.86 sec: 8,714 declarations; 44,747 references; 2 unresolved inclusions; 36 syntax errors; 188 unresolved names (0.35%)
+!ENTRY org.eclipse.cdt.core 1 0 2025-10-07 13:12:46.429
+!MESSAGE Indexed 'lab2' (20 sources, 108 headers) in 3.94 sec: 8,720 declarations; 44,768 references; 2 unresolved inclusions; 36 syntax errors; 188 unresolved names (0.35%)
 
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:10:36.954
+!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:13:53.056
 !MESSAGE Error
 !STACK 1
 org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
@@ -475,7 +475,7 @@ Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.me
 	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
 	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
 	... 28 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:10:36.956
+!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:13:53.058
 !MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
 !STACK 0
 java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
@@ -510,7 +510,7 @@ java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plu
 	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:43)
 	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
 
-!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:10:36.963
+!ENTRY org.eclipse.cdt.ui 4 4 2025-10-07 13:13:53.065
 !MESSAGE Error
 !STACK 1
 org.eclipse.core.runtime.CoreException: Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
@@ -551,7 +551,7 @@ Caused by: java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.me
 	at java.base/java.nio.file.Files.createDirectories(Files.java:782)
 	at org.eclipse.core.internal.filesystem.local.LocalFile.mkdir(LocalFile.java:367)
 	... 30 more
-!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:10:36.964
+!SUBENTRY 1 org.eclipse.core.filesystem 4 272 2025-10-07 13:13:53.066
 !MESSAGE Could not write file: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui.
 !STACK 0
 java.nio.file.FileSystemException: E:\Nam4\VXL_VDK\STM32LAB2\LAB2\.metadata\.plugins\org.eclipse.cdt.ui: Unable to determine if root directory exists
