@@ -165,7 +165,7 @@ void display7SEG (int num) {
 }
 }
 // End display7SEG
-const int MAX_LED = 4;
+const unsigned int MAX_LED = 4;
 int index_led = 0;
 int led_buffer[4];
 void update7SEG(int index){
@@ -251,22 +251,26 @@ int main(void)
   MX_GPIO_Init();
   MX_TIM2_Init();
   /* USER CODE BEGIN 2 */
-  HAL_GPIO_WritePin(EN0_GPIO_Port, EN0_Pin, GPIO_PIN_SET);
-  HAL_GPIO_WritePin(EN1_GPIO_Port, EN1_Pin, GPIO_PIN_SET);
-  HAL_GPIO_WritePin(EN2_GPIO_Port, EN2_Pin, GPIO_PIN_SET);
-  HAL_GPIO_WritePin(EN3_GPIO_Port, EN3_Pin, GPIO_PIN_SET);
+HAL_GPIO_WritePin(EN0_GPIO_Port, EN0_Pin, GPIO_PIN_SET);
+HAL_GPIO_WritePin(EN1_GPIO_Port, EN1_Pin, GPIO_PIN_SET);
+HAL_GPIO_WritePin(EN2_GPIO_Port, EN2_Pin, GPIO_PIN_SET);
+HAL_GPIO_WritePin(EN3_GPIO_Port, EN3_Pin, GPIO_PIN_SET);
 HAL_TIM_Base_Start_IT(&htim2);
   /* USER CODE END 2 */
 
   /* Infinite loop */
   /* USER CODE BEGIN WHILE */
-setTimer1(100);
 int hour = 15, minute = 8, second = 50;
 setTimer0(100);
+setTimer1(25);
+updateClockBuffer(hour, minute);
   while (1)
   {
+	  //1s chay 1 lan
 	  if(timer0_flag == 1){
 	setTimer0(100);
+	HAL_GPIO_TogglePin(DOT_GPIO_Port, DOT_Pin);
+	HAL_GPIO_TogglePin(RED_LED_GPIO_Port, RED_LED_Pin);
 	  second++;
 	  if (second >= 60){
 		  second = 0;
@@ -279,14 +283,15 @@ setTimer0(100);
 	  if (hour >= 24){
 		  hour = 0;
 	  }
+	  updateClockBuffer(hour, minute);
 	  }
 
-	  updateClockBuffer(hour, minute);
-	  if(timer1_flag==1){
-		  setTimer1(100);
-		  HAL_GPIO_TogglePin(DOT_GPIO_Port, DOT_Pin);
-		  HAL_GPIO_TogglePin(RED_LED_GPIO_Port, RED_LED_Pin);
-}
+	  //4s chay 1 lan
+	  if(timer1_flag == 1){
+		  setTimer1(25);
+		  update7SEG(index_led++);
+			  if (!(index_led < MAX_LED)) index_led = 0;
+	  }
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -424,22 +429,9 @@ static void MX_GPIO_Init(void)
 
 /* USER CODE BEGIN 4 */
 
-int counter = 100;
+
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
 	timer_run();
-	if (counter == 100){
-		update7SEG(index_led++);
-	}else if (counter == 75){
-		update7SEG(index_led++);
-	}else if (counter == 50){
-		update7SEG(index_led++);
-	}else if (counter == 25){
-		update7SEG(index_led++);
-	}
-	if (!(index_led < MAX_LED)) index_led = 0;
-	counter = (counter > 0) ? counter - 1: 100;
-	timerRun();
-
 }
 /* USER CODE END 4 */
 
