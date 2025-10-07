@@ -56,6 +56,7 @@ static void MX_TIM2_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+
 void clear7SEG() {
 	HAL_GPIO_WritePin(Led7_a_GPIO_Port, Led7_a_Pin, GPIO_PIN_SET);
 	HAL_GPIO_WritePin(Led7_f_GPIO_Port, Led7_f_Pin, GPIO_PIN_SET);
@@ -261,8 +262,11 @@ HAL_TIM_Base_Start_IT(&htim2);
   /* USER CODE BEGIN WHILE */
 setTimer1(100);
 int hour = 15, minute = 8, second = 50;
+setTimer0(100);
   while (1)
   {
+	  if(timer0_flag == 1){
+	setTimer0(100);
 	  second++;
 	  if (second >= 60){
 		  second = 0;
@@ -275,14 +279,14 @@ int hour = 15, minute = 8, second = 50;
 	  if (hour >= 24){
 		  hour = 0;
 	  }
-	  updateClockBuffer(hour, minute);
+	  }
 
-	 if(timer1_flag==1){
+	  updateClockBuffer(hour, minute);
+	  if(timer1_flag==1){
 		  setTimer1(100);
 		  HAL_GPIO_TogglePin(DOT_GPIO_Port, DOT_Pin);
 		  HAL_GPIO_TogglePin(RED_LED_GPIO_Port, RED_LED_Pin);
 }
-	 HAL_Delay(1000);
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -422,6 +426,7 @@ static void MX_GPIO_Init(void)
 
 int counter = 100;
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
+	timer_run();
 	if (counter == 100){
 		update7SEG(index_led++);
 	}else if (counter == 75){
@@ -434,6 +439,7 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
 	if (!(index_led < MAX_LED)) index_led = 0;
 	counter = (counter > 0) ? counter - 1: 100;
 	timerRun();
+
 }
 /* USER CODE END 4 */
 
