@@ -1,9 +1,9 @@
 ../Core/Src/main.c:59:6:clear7SEG	8	static
 ../Core/Src/main.c:69:6:display7SEG	16	static
-../Core/Src/main.c:171:6:update7SEG	16	static
-../Core/Src/main.c:220:5:main	8	static
-../Core/Src/main.c:275:6:SystemClock_Config	72	static
-../Core/Src/main.c:312:13:MX_TIM2_Init	32	static
-../Core/Src/main.c:357:13:MX_GPIO_Init	32	static
-../Core/Src/main.c:402:6:HAL_TIM_PeriodElapsedCallback	16	static
-../Core/Src/main.c:422:6:Error_Handler	4	static,ignoring_inline_asm
+../Core/Src/main.c:170:6:update7SEG	16	static
+../Core/Src/main.c:219:5:main	8	static
+../Core/Src/main.c:274:6:SystemClock_Config	72	static
+../Core/Src/main.c:311:13:MX_TIM2_Init	32	static
+../Core/Src/main.c:356:13:MX_GPIO_Init	32	static
+../Core/Src/main.c:401:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:421:6:Error_Handler	4	static,ignoring_inline_asm

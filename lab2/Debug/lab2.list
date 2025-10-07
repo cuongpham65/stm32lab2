@@ -135,7 +135,6 @@ void display7SEG (int num) {
  80001a2:	b082      	sub	sp, #8
  80001a4:	af00      	add	r7, sp, #0
  80001a6:	6078      	str	r0, [r7, #4]
-  // Set = Tat; Reset = Sang (giong LED)
   switch (num) {
  80001a8:	687b      	ldr	r3, [r7, #4]
  80001aa:	2b09      	cmp	r3, #9
@@ -1122,16 +1121,16 @@ static void MX_GPIO_Init(void)
 
 /* USER CODE BEGIN 4 */
 
-int counter = 200;
+int counter = 100;
 void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
  8000838:	b580      	push	{r7, lr}
  800083a:	b082      	sub	sp, #8
  800083c:	af00      	add	r7, sp, #0
  800083e:	6078      	str	r0, [r7, #4]
-	if (counter == 200){
+	if (counter == 100){
  8000840:	4b25      	ldr	r3, [pc, #148]	@ (80008d8 <HAL_TIM_PeriodElapsedCallback+0xa0>)
  8000842:	681b      	ldr	r3, [r3, #0]
- 8000844:	2bc8      	cmp	r3, #200	@ 0xc8
+ 8000844:	2b64      	cmp	r3, #100	@ 0x64
  8000846:	d108      	bne.n	800085a <HAL_TIM_PeriodElapsedCallback+0x22>
 		update7SEG(index_led++);
  8000848:	4b24      	ldr	r3, [pc, #144]	@ (80008dc <HAL_TIM_PeriodElapsedCallback+0xa4>)
@@ -1142,10 +1141,10 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
  8000852:	4618      	mov	r0, r3
  8000854:	f7ff fe36 	bl	80004c4 <update7SEG>
  8000858:	e025      	b.n	80008a6 <HAL_TIM_PeriodElapsedCallback+0x6e>
-	}else if (counter == 150){
+	}else if (counter == 75){
  800085a:	4b1f      	ldr	r3, [pc, #124]	@ (80008d8 <HAL_TIM_PeriodElapsedCallback+0xa0>)
  800085c:	681b      	ldr	r3, [r3, #0]
- 800085e:	2b96      	cmp	r3, #150	@ 0x96
+ 800085e:	2b4b      	cmp	r3, #75	@ 0x4b
  8000860:	d108      	bne.n	8000874 <HAL_TIM_PeriodElapsedCallback+0x3c>
 		update7SEG(index_led++);
  8000862:	4b1e      	ldr	r3, [pc, #120]	@ (80008dc <HAL_TIM_PeriodElapsedCallback+0xa4>)
@@ -1156,10 +1155,10 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
  800086c:	4618      	mov	r0, r3
  800086e:	f7ff fe29 	bl	80004c4 <update7SEG>
  8000872:	e018      	b.n	80008a6 <HAL_TIM_PeriodElapsedCallback+0x6e>
-	}else if (counter == 100){
+	}else if (counter == 50){
  8000874:	4b18      	ldr	r3, [pc, #96]	@ (80008d8 <HAL_TIM_PeriodElapsedCallback+0xa0>)
  8000876:	681b      	ldr	r3, [r3, #0]
- 8000878:	2b64      	cmp	r3, #100	@ 0x64
+ 8000878:	2b32      	cmp	r3, #50	@ 0x32
  800087a:	d108      	bne.n	800088e <HAL_TIM_PeriodElapsedCallback+0x56>
 		update7SEG(index_led++);
  800087c:	4b17      	ldr	r3, [pc, #92]	@ (80008dc <HAL_TIM_PeriodElapsedCallback+0xa4>)
@@ -1170,10 +1169,10 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
  8000886:	4618      	mov	r0, r3
  8000888:	f7ff fe1c 	bl	80004c4 <update7SEG>
  800088c:	e00b      	b.n	80008a6 <HAL_TIM_PeriodElapsedCallback+0x6e>
-	}else if (counter == 50){
+	}else if (counter == 25){
  800088e:	4b12      	ldr	r3, [pc, #72]	@ (80008d8 <HAL_TIM_PeriodElapsedCallback+0xa0>)
  8000890:	681b      	ldr	r3, [r3, #0]
- 8000892:	2b32      	cmp	r3, #50	@ 0x32
+ 8000892:	2b19      	cmp	r3, #25
  8000894:	d107      	bne.n	80008a6 <HAL_TIM_PeriodElapsedCallback+0x6e>
 		update7SEG(index_led++);
  8000896:	4b11      	ldr	r3, [pc, #68]	@ (80008dc <HAL_TIM_PeriodElapsedCallback+0xa4>)
@@ -1193,7 +1192,7 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
  80008b0:	4b0a      	ldr	r3, [pc, #40]	@ (80008dc <HAL_TIM_PeriodElapsedCallback+0xa4>)
  80008b2:	2200      	movs	r2, #0
  80008b4:	601a      	str	r2, [r3, #0]
-	counter = (counter > 0) ? counter - 1: 200;
+	counter = (counter > 0) ? counter - 1: 100;
  80008b6:	4b08      	ldr	r3, [pc, #32]	@ (80008d8 <HAL_TIM_PeriodElapsedCallback+0xa0>)
  80008b8:	681b      	ldr	r3, [r3, #0]
  80008ba:	2b00      	cmp	r3, #0
@@ -1202,7 +1201,7 @@ void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim){
  80008c0:	681b      	ldr	r3, [r3, #0]
  80008c2:	3b01      	subs	r3, #1
  80008c4:	e000      	b.n	80008c8 <HAL_TIM_PeriodElapsedCallback+0x90>
- 80008c6:	23c8      	movs	r3, #200	@ 0xc8
+ 80008c6:	2364      	movs	r3, #100	@ 0x64
  80008c8:	4a03      	ldr	r2, [pc, #12]	@ (80008d8 <HAL_TIM_PeriodElapsedCallback+0xa0>)
  80008ca:	6013      	str	r3, [r2, #0]
 	timerRun();
