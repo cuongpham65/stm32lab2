@@ -57,6 +57,8 @@ static void MX_TIM2_Init(void);
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
 
+
+
 void clear7SEG() {
 	HAL_GPIO_WritePin(Led7_a_GPIO_Port, Led7_a_Pin, GPIO_PIN_SET);
 	HAL_GPIO_WritePin(Led7_f_GPIO_Port, Led7_f_Pin, GPIO_PIN_SET);
@@ -258,33 +260,41 @@ void updateLEDMatrix(int index){
 	turnOffAllMatrixColumn();
 	setMatrixRowData(matrix_buffer[index]);
 	switch (index){
-	case 0:
-		HAL_GPIO_WritePin(ENM0_GPIO_Port, ENM0_Pin, RESET);
-		break;
-	case 1:
-		HAL_GPIO_WritePin(ENM1_GPIO_Port, ENM1_Pin, RESET);
-		break;
-	case 2:
-		HAL_GPIO_WritePin(ENM2_GPIO_Port, ENM2_Pin, RESET);
-		break;
-	case 3:
-		HAL_GPIO_WritePin(ENM3_GPIO_Port, ENM3_Pin, RESET);
-		break;
-	case 4:
-		HAL_GPIO_WritePin(ENM4_GPIO_Port, ENM4_Pin, RESET);
-		break;
-	case 5:
-		HAL_GPIO_WritePin(ENM5_GPIO_Port, ENM5_Pin, RESET);
-		break;
-	case 6:
-		HAL_GPIO_WritePin(ENM6_GPIO_Port, ENM6_Pin, RESET);
-		break;
-	case 7:
-		HAL_GPIO_WritePin(ENM7_GPIO_Port, ENM7_Pin, RESET);
-		break;
-	default:
-		break;
+		case 0:
+			HAL_GPIO_WritePin(ENM0_GPIO_Port, ENM0_Pin, RESET);
+			break;
+		case 1:
+			HAL_GPIO_WritePin(ENM1_GPIO_Port, ENM1_Pin, RESET);
+			break;
+		case 2:
+			HAL_GPIO_WritePin(ENM2_GPIO_Port, ENM2_Pin, RESET);
+			break;
+		case 3:
+			HAL_GPIO_WritePin(ENM3_GPIO_Port, ENM3_Pin, RESET);
+			break;
+		case 4:
+			HAL_GPIO_WritePin(ENM4_GPIO_Port, ENM4_Pin, RESET);
+			break;
+		case 5:
+			HAL_GPIO_WritePin(ENM5_GPIO_Port, ENM5_Pin, RESET);
+			break;
+		case 6:
+			HAL_GPIO_WritePin(ENM6_GPIO_Port, ENM6_Pin, RESET);
+			break;
+		case 7:
+			HAL_GPIO_WritePin(ENM7_GPIO_Port, ENM7_Pin, RESET);
+			break;
+		default:
+			break;
+		}
+}
+void shiftLeftMatrix(){
+	uint8_t first_col = matrix_buffer[0];
+	for (int i = 0; i < MAX_LED_MATRIX - 1; i++){
+		matrix_buffer[i]= matrix_buffer[i+1];
 	}
+	matrix_buffer[MAX_LED_MATRIX - 1] = first_col;
+
 }
 /* USER CODE END 0 */
 
@@ -323,6 +333,7 @@ HAL_GPIO_WritePin(EN0_GPIO_Port, EN0_Pin, GPIO_PIN_SET);
 HAL_GPIO_WritePin(EN1_GPIO_Port, EN1_Pin, GPIO_PIN_SET);
 HAL_GPIO_WritePin(EN2_GPIO_Port, EN2_Pin, GPIO_PIN_SET);
 HAL_GPIO_WritePin(EN3_GPIO_Port, EN3_Pin, GPIO_PIN_SET);
+turnOffAllMatrixColumn();
 HAL_TIM_Base_Start_IT(&htim2);
   /* USER CODE END 2 */
 
@@ -332,6 +343,7 @@ int hour = 15, minute = 8, second = 50;
 setTimer0(100);
 setTimer1(25);
 setTimer2(3);
+setTimer3(20);
 updateClockBuffer(hour, minute);
   while (1)
   {
@@ -363,13 +375,18 @@ updateClockBuffer(hour, minute);
 	  }
 
 	  if(timer2_flag == 1){
-		  setTimer2(3);
-		  updateLEDMatrix(index_led_matrix);
-		  index_led_matrix++;
-		  if (index_led_matrix >= 8){
-			  index_led_matrix = 0;
-		  }
-	  }
+	  		  setTimer2(1);
+	  		  updateLEDMatrix(index_led_matrix);
+	  		  index_led_matrix++;
+	  		  if (index_led_matrix >= 8){
+	  			  index_led_matrix = 0;
+	  		  }
+	  	  }
+	  if (timer3_flag  == 1){
+	  		  setTimer3(20);
+	  		  shiftLeftMatrix();
+
+	  	  }
 
 
     /* USER CODE END WHILE */
