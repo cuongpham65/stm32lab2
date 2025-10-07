@@ -2,7 +2,7 @@
  * software_timer.c
  *
  *  Created on: Sep 12, 2025
- *      Author: khanh
+ *      Author: Cuong
  */
 #include "software_timer.h"
 
